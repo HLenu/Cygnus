@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { FilterEngine, hostOf } from '../feature/browser_core/src/main/ets/viapad/Filters.ets'

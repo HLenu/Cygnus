@@ -1,10 +1,12 @@
+// Modified by HLenu for Cygnus from OpenHarmony applications_browser (da5725e).
+// SPDX-License-Identifier: ISC AND MIT
 {
   "name": "common",
   "version": "1.0.0",
   "description": "Browser shared utilities, models, and repositories",
   "main": "pad.ets",
   "author": "",
-  "license": "ISC",
+  "license": "ISC AND MIT",
   "dependencies": {
   }
 }

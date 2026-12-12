@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import { pasteboard } from '@kit.BasicServicesKit'
 import { util } from '@kit.ArkTS'
 import { window } from '@kit.ArkUI'
@@ -461,7 +462,7 @@ export struct SidePanel {
         .onClick(() => { this.clearing = true })
     }
     this.hint('基于 OpenHarmony applications_browser 开源改造，Cygnus 重构了平板界面并增加过滤、脚本和本地数据管理。')
-    Button('查看 ISC 和 Apache 2.0 许可').width('100%').backgroundColor('#C5E4ECF6').fontColor('#344F74')
+    Button('查看开源许可与图标授权').width('100%').backgroundColor('#C5E4ECF6').fontColor('#344F74')
       .onClick(() => { void this.perform(() => this.showLicense()) })
   }
 

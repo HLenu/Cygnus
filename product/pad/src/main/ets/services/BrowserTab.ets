@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import { webview } from '@kit.ArkWeb'
 import { BrowserUtils, cloneTab, createTabSession, TabSession } from 'common'
 import { FilterEngine, hostOf, injectionCode, PageMedia, Profile, userAgent } from 'browser_core'

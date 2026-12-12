@@ -1,6 +1,6 @@
 # Cygnus 平板浏览器改造方案
 
-基线为 [OpenHarmony applications_browser 的 da5725e](https://github.com/openharmony/applications_browser/tree/da5725e86363942caf1848fe21fde4f0c70a4eeb）。以下记录改造**之前**的配置。
+基线为 [OpenHarmony applications_browser 的 da5725e](https://github.com/openharmony/applications_browser/tree/da5725e86363942caf1848fe21fde4f0c70a4eeb)。以下记录改造**之前**的配置。
 
 | 位置 | 已核对的实现 | Cygnus 取舍 |
 | --- | --- | --- |

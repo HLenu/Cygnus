@@ -1,5 +1,9 @@
 # Cygnus
 
+[MIT license for Cygnus contributions](LICENSE) · [Attribution and icon terms](NOTICE.md) · [简体中文](README.md)
+
+This guide was rewritten for the Cygnus tablet version of OpenHarmony applications_browser.
+
 Cygnus 1.0.0 is a free, open-source tablet browser built with ArkTS, the ArkUI Stage model and ArkWeb. It is based on [OpenHarmony applications_browser](https://github.com/openharmony/applications_browser/tree/da5725e86363942caf1848fe21fde4f0c70a4eeb). This repository uses the sample bundle ID `org.example.cygnus`. Set your own unique ID in `AppScope/app.json5` before signing.
 
 The left sidebar separates normal tabs, private tabs and bookmarks. Tap Collapse or swipe left on the sidebar to hide it. Tap the leftmost toolbar button to reopen it, or use Ctrl+B to toggle it. Cygnus remembers the wide-window setting on this device. At widths below 840 vp the sidebar opens as a temporary drawer.
@@ -18,4 +22,6 @@ New installations start with no filter lists. Write your own rules or import a l
 
 ## Licenses
 
-Cygnus changes are licensed under [Apache License 2.0](LICENSE). The upstream manifests for `common` and `feature/browser_core` specify the [ISC License](LICENSES/ISC.txt). Both texts are available in the app under Privacy and Data. See [NOTICE.md](NOTICE.md) for the upstream declarations and the origin of the swan icon, which was generated from a text prompt and edited with Gemini.
+HLenu's additions and modifications are available under the **[MIT License](LICENSE)**. The retained OpenHarmony material remains subject to its original [Apache 2.0](LICENSES/Apache-2.0.txt) and [ISC](LICENSES/ISC.txt) terms as detailed in [NOTICE.md](NOTICE.md).
+
+The origami swan was generated from a text prompt and edited with the personal version of Gemini. The [icon permission](LICENSES/Cygnus-Icon.txt) covers copying, building and distributing it with Cygnus and its derivatives. Branding and trademark rights are reserved. Do not present a fork as an official release. All terms are available in the app under Privacy and Data.

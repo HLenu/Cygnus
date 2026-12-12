@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import { hostOf } from './Filters'
 
 export interface MediaLink {

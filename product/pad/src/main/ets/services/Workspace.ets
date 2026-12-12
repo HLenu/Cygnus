@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 // All dimensions are in vp. A docked sidebar takes space from the page. A drawer does not.
 export class Workspace {
   width: number

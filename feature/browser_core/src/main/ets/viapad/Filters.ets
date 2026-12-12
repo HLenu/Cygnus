@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 // 请求拦截是同步回调。订阅在加载时建立索引，匹配过程中不执行来源不明的正则。
 class Address {
   host: string = ''

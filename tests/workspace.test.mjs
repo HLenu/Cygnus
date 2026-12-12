@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { Workspace, ReadingScroll, nextTabIndex } from '../product/pad/src/main/ets/services/Workspace.ets'

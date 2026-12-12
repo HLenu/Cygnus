@@ -1,8 +1,10 @@
+// Modified by HLenu for Cygnus from OpenHarmony applications_browser (da5725e).
+// SPDX-License-Identifier: Apache-2.0 AND MIT
 {
   "name": "pad",
   "version": "1.0.0",
   "description": "Cygnus tablet browser for HarmonyOS",
-  "license": "Apache-2.0",
+  "license": "Apache-2.0 AND MIT",
   "dependencies": {
     "common": "file:../../common",
     "browser_core": "file:../../feature/browser_core"

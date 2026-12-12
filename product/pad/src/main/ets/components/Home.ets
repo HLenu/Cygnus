@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import { BookmarkItem } from 'common'
 import { Profile } from 'browser_core'
 import { Glass, GlassKind } from './Glass'

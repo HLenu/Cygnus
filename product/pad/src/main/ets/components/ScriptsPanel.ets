@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import { checkScript, exportScript, parseScript, Profile, UserScript } from 'browser_core'
 import { newId } from '../services/BrowserTab'
 import { Files } from '../services/Files'

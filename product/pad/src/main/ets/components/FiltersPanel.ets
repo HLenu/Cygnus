@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import { FilterEngine, FilterList, hostOf, Profile, validAddress } from 'browser_core'
 import { Files } from '../services/Files'
 import { newId } from '../services/BrowserTab'

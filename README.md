@@ -2,7 +2,9 @@
 
 **Cygnus 1.0.0** 是面向 Huawei MatePad 横屏和分屏的免费开源浏览器。应用使用 ArkTS、ArkUI Stage 与 ArkWeb，没有推荐资讯流、广告 SDK、付费入口或行为统计。使用时无需注册。第三方网站仍可能展示广告。
 
-[改造方案](docs/Cygnus-plan.md) · [项目来源](NOTICE.md) · [English](README_en.md)
+[改造方案](docs/Cygnus-plan.md) · [MIT 许可](LICENSE) · [上游与图标授权](NOTICE.md) · [English](README_en.md)
+
+本平板版基于 OpenHarmony applications_browser 改造，本文档由 Cygnus 项目重写。
 
 工程使用示例包名 `org.example.cygnus`，仅包含平板构建所需的模块、资源和测试。调试签名前请在 `AppScope/app.json5` 中填写自己的唯一包名。不同包名的应用使用独立的数据目录。
 
@@ -119,7 +121,8 @@ hvigorw --mode module -p module=pad@default -p product=default -p requiredDevice
 完成调试签名后，安装并启动。只有一台设备连接时可使用以下命令，多台设备时在各条命令的 `hdc` 后加 `-t <目标设备>`。
 
 ```powershell
-$bundle = (Get-Content -Raw -LiteralPath '.\AppScope\app.json5' | ConvertFrom-Json).app.bundleName
+$bundle = (Get-Content -LiteralPath '.\AppScope\app.json5' -Encoding UTF8 |
+    Where-Object { $_ -notmatch '^\s*//' } | ConvertFrom-Json).app.bundleName
 hdc list targets
 $hap = '.\product\pad\build\default\outputs\default\pad-default-signed.hap'
 if (!(Test-Path -LiteralPath $hap)) { throw '未找到签名包，请检查 default 签名配置' }
@@ -144,7 +147,8 @@ node --import ./tests/register.mjs --test tests/*.test.mjs
 在开发机运行 `node tests/device-fixture.mjs`，它仅监听本机 18943 端口。另开配置好 DevEco 路径的终端，连接测试平板。
 
 ```powershell
-$bundle = (Get-Content -Raw -LiteralPath '.\AppScope\app.json5' | ConvertFrom-Json).app.bundleName
+$bundle = (Get-Content -LiteralPath '.\AppScope\app.json5' -Encoding UTF8 |
+    Where-Object { $_ -notmatch '^\s*//' } | ConvertFrom-Json).app.bundleName
 hdc rport tcp:18943 tcp:18943
 hdc shell aa start -a MainAbility -b $bundle -U http://127.0.0.1:18943/
 ```
@@ -175,6 +179,8 @@ $app = Get-ChildItem -Path .\build\outputs\default -Filter '*-default-unsigned.a
 
 ## 许可
 
-Cygnus 的代码改造采用 [Apache License 2.0](LICENSE)。上游的 `common` 和 `feature/browser_core` 模块标注 [ISC](LICENSES/ISC.txt)。[项目来源](NOTICE.md)列出原始声明和图标来源。两份许可全文均可在应用的“隐私与数据”中查看。
+HLenu 为 Cygnus 新增的代码及修改采用 **[MIT License](LICENSE)**。保留的 OpenHarmony 内容继续适用 [Apache 2.0](LICENSES/Apache-2.0.txt) 和 [ISC](LICENSES/ISC.txt)，具体范围见[来源和修改说明](NOTICE.md)。
+
+折纸天鹅图标由个人版 Gemini 生成并编辑。[图标授权](LICENSES/Cygnus-Icon.txt)允许随项目和衍生版本复制、构建、分发，品牌和商标权利保留。请勿冒充官方版本。应用内可从“隐私与数据”查看全部许可。
 
 第三方规则、站点内容和用户脚本由各自权利人授权。

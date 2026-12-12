@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 // Use ArkTS sources directly. The SDK build separately enforces ArkTS restrictions.
 import { registerHooks, stripTypeScriptTypes } from 'node:module'
 import { readFileSync } from 'node:fs'

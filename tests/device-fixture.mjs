@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 // Run on the development machine, paired with hdc rport tcp:18943 tcp:18943.
 import { createServer } from 'node:http'
 

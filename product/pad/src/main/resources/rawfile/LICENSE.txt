@@ -1,3 +1,57 @@
+Cygnus
+Based on OpenHarmony applications_browser (da5725e).
+https://github.com/openharmony/applications_browser/tree/da5725e86363942caf1848fe21fde4f0c70a4eeb
+
+Cygnus additions and modifications by HLenu are licensed under MIT.
+Upstream code remains under its original terms (Apache-2.0 and ISC).
+The tablet interface, tab management, filtering, scripting and backups
+have been redesigned for Cygnus. The icon has separate terms.
+
+MIT License
+
+Copyright (c) 2026 HLenu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Cygnus 折纸天鹅图标使用许可
+
+适用文件为 AppScope/resources/base/media/cygnus.jpg 及构建生成的相应尺寸版本。
+项目方使用个人版 Gemini 通过文字提示生成初稿，并使用 Gemini 进一步编辑。
+
+在项目方有权许可的范围内，允许随 Cygnus 项目及其衍生版本复制、展示、构建
+和分发该图标，包括源码及编译后的应用。允许为适配设备调整尺寸和格式。
+Cygnus 名称、图标所涉及的品牌和商标权利由各自权利人保留。不得冒充官方
+发行版本或虚假表示获得官方认可。该许可不限制依法享有的权利。
+
+Cygnus origami swan icon permission
+
+This permission covers AppScope/resources/base/media/cygnus.jpg and its
+build-generated sizes. The project used the personal version of Gemini to
+generate the initial image from a text prompt and to edit it further.
+
+To the extent of the rights held by the project, you may copy, display,
+build with and distribute the icon with Cygnus and its derivatives, in
+source and compiled form. You may resize and reformat it for devices.
+The respective holders retain their rights in the Cygnus name, branding
+and trademarks. Do not pass off a derivative as an official release or
+falsely imply endorsement. This permission does not limit statutory rights.
+
 ISC License
 
 OpenHarmony applications_browser (common and feature/browser_core)
@@ -15,6 +69,7 @@ ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
 WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
 
                                  Apache License
                            Version 2.0, January 2004

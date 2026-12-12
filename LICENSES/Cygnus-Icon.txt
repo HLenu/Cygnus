@@ -1,0 +1,22 @@
+Cygnus 折纸天鹅图标使用许可
+
+适用文件为 AppScope/resources/base/media/cygnus.jpg 及构建生成的相应尺寸版本。
+项目方使用个人版 Gemini 通过文字提示生成初稿，并使用 Gemini 进一步编辑。
+
+在项目方有权许可的范围内，允许随 Cygnus 项目及其衍生版本复制、展示、构建
+和分发该图标，包括源码及编译后的应用。允许为适配设备调整尺寸和格式。
+Cygnus 名称、图标所涉及的品牌和商标权利由各自权利人保留。不得冒充官方
+发行版本或虚假表示获得官方认可。该许可不限制依法享有的权利。
+
+Cygnus origami swan icon permission
+
+This permission covers AppScope/resources/base/media/cygnus.jpg and its
+build-generated sizes. The project used the personal version of Gemini to
+generate the initial image from a text prompt and to edit it further.
+
+To the extent of the rights held by the project, you may copy, display,
+build with and distribute the icon with Cygnus and its derivatives, in
+source and compiled form. You may resize and reformat it for devices.
+The respective holders retain their rights in the Cygnus name, branding
+and trademarks. Do not pass off a derivative as an official release or
+falsely imply endorsement. This permission does not limit statutory rights.

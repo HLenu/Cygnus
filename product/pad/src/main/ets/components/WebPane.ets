@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import { webview } from '@kit.ArkWeb'
 import { deviceInfo } from '@kit.BasicServicesKit'
 import { hidingBatches, hostOf } from 'browser_core'

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 export interface UserScript {
   id: string
   name: string

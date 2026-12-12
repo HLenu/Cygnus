@@ -1,3 +1,5 @@
+// Rewritten by HLenu for Cygnus, replacing the OpenHarmony applications_browser tablet stub (da5725e).
+// SPDX-License-Identifier: MIT
 import { common } from '@kit.AbilityKit'
 import { KeyCode } from '@kit.InputKit'
 import { hilog } from '@kit.PerformanceAnalysisKit'

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import { UIAbility, Want } from '@kit.AbilityKit'
 import { window } from '@kit.ArkUI'
 import { webview } from '@kit.ArkWeb'

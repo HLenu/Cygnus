@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import { uiMaterial } from '@kit.ArkUI'
 import { deviceInfo } from '@kit.BasicServicesKit'
 import { hilog } from '@kit.PerformanceAnalysisKit'

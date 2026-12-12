@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 # Validate the contents of a local Cygnus HAP or a single-module APP. This does not validate signatures.
 [CmdletBinding()]
 param(
@@ -31,7 +32,8 @@ function Assert-CygnusReleaseDevices($Devices, [string]$Location) {
     }
 }
 
-$profile = Get-Content -LiteralPath (Join-Path $PSScriptRoot '../AppScope/app.json5') -Raw | ConvertFrom-Json
+$profile = Get-Content -LiteralPath (Join-Path $PSScriptRoot '../AppScope/app.json5') -Encoding UTF8 |
+    Where-Object { $_ -notmatch '^\s*//' } | ConvertFrom-Json
 $file = Get-Item -LiteralPath $Path
 if ($file.Extension -notin @('.app', '.hap')) { throw 'Expected a HAP or APP' }
 $outer = [IO.Compression.ZipFile]::OpenRead($file.FullName)
@@ -94,11 +96,14 @@ try {
         $icon.Dispose()
     }
     $license = Read-CygnusZipText $hap 'resources/rawfile/LICENSE.txt'
-    $isc = Get-Content -LiteralPath (Join-Path $PSScriptRoot '../LICENSES/ISC.txt') -Raw
-    $apache = Get-Content -LiteralPath (Join-Path $PSScriptRoot '../LICENSE') -Raw
-    $expected = $isc.TrimEnd() + "`n`n" + $apache.TrimStart([char[]]"`r`n")
-    if ($license.Replace("`r`n", "`n").TrimEnd() -cne $expected.Replace("`r`n", "`n").TrimEnd()) {
-        throw 'Packaged license must contain the ISC and Apache 2.0 texts in full'
+    $texts = foreach ($pathName in @('LICENSE', 'LICENSES/Cygnus-Icon.txt', 'LICENSES/ISC.txt', 'LICENSES/Apache-2.0.txt')) {
+        $source = Get-Content -LiteralPath (Join-Path $PSScriptRoot "../$pathName") -Encoding UTF8 -Raw
+        $source.Replace("`r`n", "`n").TrimEnd()
+    }
+    $license = $license.Replace("`r`n", "`n").TrimEnd()
+    if (-not $license.Contains('OpenHarmony applications_browser (da5725e)') -or
+        -not $license.EndsWith(($texts -join "`n`n"), [StringComparison]::Ordinal)) {
+        throw 'Missing or altered Cygnus attribution, MIT, icon terms, ISC or Apache 2.0 text'
     }
     [PSCustomObject]@{
         File = $file.Name

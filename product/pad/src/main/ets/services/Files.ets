@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import { common } from '@kit.AbilityKit'
 import { buffer, url, util } from '@kit.ArkTS'
 import { BusinessError } from '@kit.BasicServicesKit'

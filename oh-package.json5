@@ -1,5 +1,8 @@
+// Modified by HLenu for Cygnus from OpenHarmony applications_browser (da5725e).
+// SPDX-License-Identifier: Apache-2.0 AND MIT
 {
   "modelVersion": "6.1.0",
+  "license": "MIT AND Apache-2.0 AND ISC",
   "description": "Cygnus — an ArkWeb browser for HarmonyOS tablets",
   "dependencies": {}
 }

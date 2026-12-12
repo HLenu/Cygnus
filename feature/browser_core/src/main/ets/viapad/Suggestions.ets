@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import type { BookmarkItem, TabSession } from 'common'
 
 export interface Suggestion {

@@ -1,3 +1,5 @@
+// Modified by HLenu for Cygnus from OpenHarmony applications_browser (da5725e).
+// SPDX-License-Identifier: ISC AND MIT
 {
   "module": {
     "name": "browser_core",

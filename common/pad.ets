@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 // Keep the tablet entry independent of the system browser's database and download services.
 export { TabSession, createTabSession } from './src/main/ets/model/TabSession'
 export { BookmarkItem, createBookmarkItem } from './src/main/ets/model/BookmarkItem'
