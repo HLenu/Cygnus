@@ -175,4 +175,6 @@ $app = Get-ChildItem -Path .\build\outputs\default -Filter '*-default-unsigned.a
 
 ## 许可
 
-Cygnus 的代码改造按 [Apache License 2.0](LICENSE) 提供。上游代码及图标来源见[项目来源](NOTICE.md)。第三方规则、站点内容和用户脚本由各自权利人授权。
+Cygnus 的代码改造采用 [Apache License 2.0](LICENSE)。上游的 `common` 和 `feature/browser_core` 模块标注 [ISC](LICENSES/ISC.txt)。[项目来源](NOTICE.md)列出原始声明和图标来源。两份许可全文均可在应用的“隐私与数据”中查看。
+
+第三方规则、站点内容和用户脚本由各自权利人授权。

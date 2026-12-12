@@ -94,9 +94,11 @@ try {
         $icon.Dispose()
     }
     $license = Read-CygnusZipText $hap 'resources/rawfile/LICENSE.txt'
-    $original = Get-Content -LiteralPath (Join-Path $PSScriptRoot '../LICENSE') -Raw
-    if ($license.Replace("`r`n", "`n").Trim() -cne $original.Replace("`r`n", "`n").Trim()) {
-        throw 'Packaged license does not match the source'
+    $isc = Get-Content -LiteralPath (Join-Path $PSScriptRoot '../LICENSES/ISC.txt') -Raw
+    $apache = Get-Content -LiteralPath (Join-Path $PSScriptRoot '../LICENSE') -Raw
+    $expected = $isc.TrimEnd() + "`n`n" + $apache.TrimStart([char[]]"`r`n")
+    if ($license.Replace("`r`n", "`n").TrimEnd() -cne $expected.Replace("`r`n", "`n").TrimEnd()) {
+        throw 'Packaged license must contain the ISC and Apache 2.0 texts in full'
     }
     [PSCustomObject]@{
         File = $file.Name

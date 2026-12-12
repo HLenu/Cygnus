@@ -15,3 +15,7 @@ The checkout contains no developer signing configuration. Market distribution re
 Cygnus does not serve ads, charge fees or collect analytics. Websites, the Bing search service and optional filter subscriptions make network requests. Review scripts before enabling them. Backups are unencrypted. Private tabs use separate web storage and disable user scripts and styles.
 
 New installations start with no filter lists. Write your own rules or import a local UTF-8 file. To subscribe online, type or paste an HTTPS list address into the empty field and confirm the download. Newly added lists are enabled immediately. You can disable or remove them at any time. Updates are manual. Restoring a backup reads the saved lists and addresses without contacting the list providers.
+
+## Licenses
+
+Cygnus changes are licensed under [Apache License 2.0](LICENSE). The upstream manifests for `common` and `feature/browser_core` specify the [ISC License](LICENSES/ISC.txt). Both texts are available in the app under Privacy and Data. See [NOTICE.md](NOTICE.md) for the upstream declarations and the origin of the swan icon, which was generated from a text prompt and edited with Gemini.
