@@ -2,6 +2,8 @@
 
 **Cygnus 1.0.0** 是面向 Huawei MatePad 横屏和分屏的免费开源浏览器。应用使用 ArkTS、ArkUI Stage 与 ArkWeb，没有推荐资讯流、广告 SDK、付费入口或行为统计。使用时无需注册。第三方网站仍可能展示广告。
 
+Cygnus 仅在 [GitHub](https://github.com/HLenu/Cygnus) 发布源码，已取消应用市场上架计划。如需在平板上使用，请按下文步骤自行构建和签名。
+
 [改造方案](docs/Cygnus-plan.md) · [MIT 许可](LICENSE) · [上游与图标授权](NOTICE.md) · [English](README_en.md)
 
 本平板版基于 OpenHarmony applications_browser 改造，本文档由 Cygnus 项目重写。
@@ -159,7 +161,7 @@ hdc shell aa start -a MainAbility -b $bundle -U http://127.0.0.1:18943/
 
 结束后运行 `hdc fport ls` 核对转发，执行 `hdc fport rm tcp:18943 tcp:18943`，在服务终端按 Ctrl+C 结束测试页。
 
-## 发布
+## 本地 Release 构建（可选）
 
 ```powershell
 hvigorw --mode project -p product=default -p buildMode=release assembleApp --no-daemon
@@ -168,14 +170,14 @@ Get-ChildItem -Path .\build\outputs\default -Filter *.app
 
 当前入口模块 `product/pad/src/main/module.json5` 只声明 `tablet`，共享 HAR 可适配多种设备。
 
-包内容检查脚本会核对包名、构建模式、版本、模块、权限、资源和敏感文件。Release 模式还会检查 APP 的两处设备列表和内部 HAP 的声明，拒绝包含手机的首发包。该脚本读取本地归档，不校验证书链。
+包内容检查脚本会核对包名、构建模式、版本、模块、权限、资源和敏感文件。Release 模式还会检查 APP 的两处设备列表和内部 HAP 的声明，确认入口模块仅面向平板。该脚本读取本地归档，不校验证书链。
 
 ```powershell
 $app = Get-ChildItem -Path .\build\outputs\default -Filter '*-default-unsigned.app' | Select-Object -First 1
 & .\tools\Test-CygnusPackage.ps1 -Path $app.FullName -Mode release
 ```
 
-未配置签名时输出 `*-default-unsigned.app`，文件前缀与工程目录有关。调试 HAP 与未签名 APP 均不能直接用于商店发布。
+未配置签名时输出 `*-default-unsigned.app`，文件前缀与工程目录有关。该文件可用于检查构建结果。真机调试请使用上文的签名 HAP。
 
 ## 许可
 
@@ -184,3 +186,5 @@ HLenu 为 Cygnus 新增的代码及修改采用 **[MIT License](LICENSE)**。保
 折纸天鹅图标由个人版 Gemini 生成并编辑。[图标授权](LICENSES/Cygnus-Icon.txt)允许随项目和衍生版本复制、构建、分发，品牌和商标权利保留。请勿冒充官方版本。应用内可从“隐私与数据”查看全部许可。
 
 第三方规则、站点内容和用户脚本由各自权利人授权。
+
+[🦢](docs/user-agreement.md "那份从未弹出的用户协议")

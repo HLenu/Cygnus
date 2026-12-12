@@ -14,7 +14,7 @@ Supported devices on API 26 or later use HarmonyOS immersive material. Other dev
 
 Open the project root in DevEco Studio with the HarmonyOS 26 SDK. Select the `default` product and `pad` module, sync OHPM dependencies and configure your own automatic debug signing for a physical tablet. From a DevEco terminal, run `ohpm install --all` followed by `hvigorw assembleHap`. Install the signed output with `hdc install -r product/pad/build/default/outputs/default/pad-default-signed.hap`. Launch with `hdc shell aa start -a MainAbility -b <your-bundle-name>` after substituting the bundle ID configured in `AppScope/app.json5`.
 
-The checkout contains no developer signing configuration. Market distribution requires a separate release signature. See the [Chinese build and test guide](README.md), [design notes](docs/Cygnus-plan.md), [project attribution](NOTICE.md) and [license](LICENSE).
+The checkout contains no developer signing configuration. Cygnus is distributed as source code on [GitHub](https://github.com/HLenu/Cygnus). We have cancelled plans for an app store release. See the [Chinese build and test guide](README.md), [design notes](docs/Cygnus-plan.md), [project attribution](NOTICE.md) and [license](LICENSE).
 
 Cygnus does not serve ads, charge fees or collect analytics. Websites, the Bing search service and optional filter subscriptions make network requests. Review scripts before enabling them. Backups are unencrypted. Private tabs use separate web storage and disable user scripts and styles.
 
@@ -25,3 +25,5 @@ New installations start with no filter lists. Write your own rules or import a l
 HLenu's additions and modifications are available under the **[MIT License](LICENSE)**. The retained OpenHarmony material remains subject to its original [Apache 2.0](LICENSES/Apache-2.0.txt) and [ISC](LICENSES/ISC.txt) terms as detailed in [NOTICE.md](NOTICE.md).
 
 The origami swan was generated from a text prompt and edited with the personal version of Gemini. The [icon permission](LICENSES/Cygnus-Icon.txt) covers copying, building and distributing it with Cygnus and its derivatives. Branding and trademark rights are reserved. Do not present a fork as an official release. All terms are available in the app under Privacy and Data.
+
+[🦢](docs/user-agreement.md "The agreement that never popped up · 中文")
