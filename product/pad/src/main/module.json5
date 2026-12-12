@@ -1,0 +1,38 @@
+{
+  "module": {
+    "name": "pad",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "MainAbility",
+    "deviceTypes": ["tablet"],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "requestPermissions": [{ "name": "ohos.permission.INTERNET" }],
+    "abilities": [
+      {
+        "name": "MainAbility",
+        "srcEntry": "./ets/MainAbility/MainAbility.ets",
+        "description": "$string:module_desc",
+        "icon": "$media:cygnus",
+        "label": "$string:app_name",
+        "startWindowIcon": "$media:cygnus",
+        "startWindowBackground": "$color:start_window_background",
+        "orientation": "auto_rotation_restricted",
+        "supportWindowMode": ["fullscreen", "split", "floating"],
+        "exported": true,
+        "skills": [
+          {
+            "entities": ["entity.system.home"],
+            "actions": ["ohos.want.action.home"]
+          },
+          {
+            "entities": ["entity.system.browsable"],
+            "actions": ["ohos.want.action.viewData"],
+            "uris": [{ "scheme": "https" }, { "scheme": "http" }]
+          }
+        ]
+      }
+    ]
+  }
+}

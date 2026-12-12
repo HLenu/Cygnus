@@ -1,0 +1,10 @@
+{
+  "name": "pad",
+  "version": "1.0.0",
+  "description": "Cygnus tablet browser for HarmonyOS",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "common": "file:../../common",
+    "browser_core": "file:../../feature/browser_core"
+  }
+}

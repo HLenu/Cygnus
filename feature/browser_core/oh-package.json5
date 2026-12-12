@@ -1,0 +1,13 @@
+{
+  "name": "browser_core",
+  "version": "1.0.0",
+  "description": "Browser core services: tabs, settings, data sync",
+  "main": "pad.ets",
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "common": "file:../../common"
+  },
+  "devDependencies": {},
+  "dynamicDependencies": {}
+}
